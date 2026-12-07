@@ -40,3 +40,6 @@ desktop.ini
 .project
 .classpath
 .settings/
+
+tools/
+target/
